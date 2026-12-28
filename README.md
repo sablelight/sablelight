@@ -4,8 +4,6 @@ Backend / full-stack developer. Go, Python, C#, PostgreSQL, Redis, Cloudflare Wo
 
 Open to **junior backend and full-stack roles**.
 
-> This account is pseudonymous. My real name is on my CV and I'm happy to give it directly — email me and ask.
-
 ## What I've built
 
 | Project | Stack | What it does |
@@ -27,7 +25,6 @@ Open to **junior backend and full-stack roles**.
 
 ## Contact
 
-- Email: ``
 - Site: https://sablelight.github.io/sablelight/
 
 ---
